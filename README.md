@@ -1,7 +1,7 @@
 # 👩🏻‍💻📊 Isabella Piffer
 `Engenharia de Dados`
 
-Estudante de ADS em formação para Engenharia de Dados. Aberta a oportunidades.
+Estudante de ADS, construindo projetos com SQL, Python e dbt. Aberta a oportunidades.
 
 <p>
   <a href="https://www.linkedin.com/in/isabella-piffer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -13,9 +13,8 @@ Estudante de ADS em formação para Engenharia de Dados. Aberta a oportunidades.
 ## Linguagens e Tecnologias
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/DuckDB-000000?style=for-the-badge&logo=duckdb&logoColor=white" alt="DuckDB" />
-  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge" alt="dbt" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="48" alt="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="48" alt="MySQL" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/duckdb" height="48" alt="DuckDB" />&nbsp;&nbsp;
+  <img src="https://github.com/dbt-labs.png" height="48" alt="dbt" />
 </p>
