@@ -25,7 +25,7 @@
 
 ---
 
-<h2 align="center">Vamos nos conectar</h2>
+<h2 align="center">Vamos conversar?</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/isabella-piffer"><img width="118" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
