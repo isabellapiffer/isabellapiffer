@@ -1,4 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=wave&color=0:5BC8FF,100:C79BFF&height=220&text=Isabella%20Piffer&fontColor=ffffff&fontAlignY=38" width="100%" alt="Isabella Piffer" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=700&size=28&duration=3000&pause=1500&color=8BB4FF&center=true&vCenter=true&width=600&lines=Engenharia+de+Dados+%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB%F0%9F%8E%B2" alt="Engenharia de Dados" />
+</p>
 <h2 align="center">Engenharia de Dados 👩🏻‍💻🎲</h2>
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas, com foco em Engenharia de Dados.
@@ -10,16 +12,14 @@
 ---
 
 <h2 align="center">Linguagens e Tecnologias</h2>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py" height="48" alt="Python" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=duckdb" height="48" alt="DuckDB" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/dbt-labs.png" height="48" alt="dbt" />
-</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/DuckDB-000000?style=for-the-badge&logo=duckdb&logoColor=white" alt="DuckDB" />
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge" alt="dbt" />
+</p>
 ---
 
 <p align="center">
