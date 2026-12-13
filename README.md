@@ -1,7 +1,7 @@
-# 👩🏻‍💻 Isabella Piffer
-`Dados`
+# 👩🏻‍💻📊 Isabella Piffer
+`Engenharia de Dados`
 
-Estudante de ADS, focada em dados, com projetos em SQL, dbt e DuckDB. Aberta a oportunidades.
+Estudante de ADS em formação para Engenharia de Dados. Aberta a oportunidades.
 
 <p>
   <a href="https://www.linkedin.com/in/isabella-piffer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -10,11 +10,12 @@ Estudante de ADS, focada em dados, com projetos em SQL, dbt e DuckDB. Aberta a o
 
 ---
 
-## Projetos
+## Linguagens e Tecnologias
 
-- [Detecção de golpes no Pix](https://github.com/isabellapiffer/pix-fraud-pipeline): pipeline com dbt e DuckDB que classifica 6,3 milhões de transações simuladas por risco de golpe.
-- [Análise de oportunidades em um pet shop](https://github.com/isabellapiffer/analise-clinica-petshop-sql): análise em SQL (MySQL), com dados fictícios, sobre quanto a clínica veterinária deixa de faturar com clientes do banho e tosa.
-
-## Linguagens e tecnologias
-
-SQL, MySQL, DuckDB, dbt, Python
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/DuckDB-000000?style=for-the-badge&logo=duckdb&logoColor=white" alt="DuckDB" />
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge" alt="dbt" />
+</p>
