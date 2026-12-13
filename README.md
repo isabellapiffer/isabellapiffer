@@ -1,5 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:87CEEB,100:B9A7E8&height=220&text=Isabella%20Piffer&fontColor=ffffff&fontAlignY=38" width="100%" alt="Isabella Piffer" />
-
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:5BC8FF,100:C79BFF&height=220&text=Isabella%20Piffer&fontColor=ffffff&fontAlignY=38" width="100%" alt="Isabella Piffer" />
 <h2 align="center">Engenharia de Dados 👩🏻‍💻🎲</h2>
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas, com foco em Engenharia de Dados.
