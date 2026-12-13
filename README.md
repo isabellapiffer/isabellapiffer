@@ -1,7 +1,7 @@
-# 👩🏻‍💻📊 Isabella Piffer
+# 👩🏻‍💻🎲 Isabella Piffer
 `Engenharia de Dados`
 
-Estudante de ADS, construindo projetos com SQL, Python e dbt. Aberta a oportunidades.
+Estudante de ADS.
 
 <p>
   <a href="https://www.linkedin.com/in/isabella-piffer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
