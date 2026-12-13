@@ -1,9 +1,11 @@
+<img src="banner.svg" width="100%" alt="Isabella Piffer" />
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=700&size=28&duration=3000&pause=1500&color=8BB4FF&center=true&vCenter=true&width=600&lines=Engenharia+de+Dados+%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB%F0%9F%8E%B2" alt="Engenharia de Dados" />
 </p>
-<h2 align="center">Engenharia de Dados 👩🏻‍💻🎲</h2>
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas, com foco em Engenharia de Dados.
+
 - ⚙️ Trato dados brutos
 - 🔍 Respondo perguntas de negócio com SQL no MySQL
 - 🏗️ Construo pipelines em camadas (bronze, silver e gold) com dbt e DuckDB
@@ -20,6 +22,7 @@
   <img src="https://img.shields.io/badge/DuckDB-000000?style=for-the-badge&logo=duckdb&logoColor=white" alt="DuckDB" />
   <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge" alt="dbt" />
 </p>
+
 ---
 
 <p align="center">
